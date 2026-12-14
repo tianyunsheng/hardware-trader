@@ -1,0 +1,11 @@
+{
+  "id": "wild_swing",
+  "name": "狂欢波动",
+  "version": "1.0",
+  "author": "官方示例",
+  "description": "向上最多 +20 个点、向下最多 -12 个点，行情暴躁，容易暴富也容易爆仓",
+  "config": {
+    "up_step": [2.0, 20.0],
+    "down_step": [2.0, 12.0]
+  }
+}

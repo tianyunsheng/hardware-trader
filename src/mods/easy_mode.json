@@ -1,0 +1,11 @@
+{
+  "id": "easy_mode",
+  "name": "简单模式",
+  "version": "1.0",
+  "author": "官方示例",
+  "description": "初始资金翻倍到 2 万，胜利线降到 3 万，新手先用它熟悉手感",
+  "config": {
+    "initial_money": 20000,
+    "win_asset": 30000
+  }
+}
