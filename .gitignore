@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+save.json
+tutorial_done.flag
+mods_state.json
+*.zip
+发布/
