@@ -70,6 +70,28 @@ images/          截图
 - 两份 MOD 改同一个数值 → 会提示**哪个文件和哪个文件冲突**，并给出修复建议
 - 详细写法见 [`docs/MOD设计规范.md`](docs/MOD设计规范.md)
 
+## 一起改这个游戏
+
+源码全在这里，MIT 协议，**随便拿去改、改完想合并回来就提 PR**。
+
+三条路，从易到难：
+
+| 想干什么 | 怎么做 |
+| --- | --- |
+| 只改数值（初始资金、浮动幅度、胜利线） | 写个 `.json` MOD 丢进 `mods/`，不用碰源码，见 [MOD 设计规范](docs/MOD设计规范.md) |
+| 加一个新标的 / 改规则逻辑 | 写 `.py` MOD，或直接改 `src/game_core.py` |
+| 换界面、加功能 | 改 `src/ui_canvas.py` / `src/main.py`，先读 [开发方案](docs/开发方案.md) |
+
+**Fork 流程**：
+
+1. 右上角 **Fork** 一份到你自己的账号
+2. 改代码，本地 `python src/main.py` 就能跑
+3. 想合并回来 → **Pull requests → New pull request**，写清楚改了什么
+
+提交前请确认：`python src/main.py` 能正常启动；改了数值的话，说明是哪个文件、改成多少。
+
+更细的开发约定见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
 ## 存档
 
 游戏目录下的 `save.json` 自动保存；`tutorial_done.flag` 记录教程是否看过。删掉即恢复初始状态。
